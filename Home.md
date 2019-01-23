@@ -1,1 +1,1 @@
-Welcome to the RPGLite wiki!
+Welcome to the RPG Lite Mod wiki!
