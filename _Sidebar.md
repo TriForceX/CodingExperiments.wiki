@@ -11,5 +11,4 @@
 
 **Other**
 * [[Public Requests]]
-* [[Config Examples]]
 * [[Recommended Assets]]
