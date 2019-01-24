@@ -6,6 +6,7 @@ Below you will find the complete list of people's request via e-mail or discord.
 - User account and profile system
 - Administration management system
 - Credit system (Buy Weapons, Vehicles and NPC)
+- User leveling system
 - NPC follower and control
 - In-game mail & notification system
 - Custom player classes
@@ -14,7 +15,9 @@ Below you will find the complete list of people's request via e-mail or discord.
 - Custom map entities (Weapon generator, NPC helper, etc...)
 - Custom atmospherics effects (Rain, snow, sun, etc...)
 - Grapple hook
+- Manual lightsaber blocking system
 
 ## Not reviewed yet
 - Battle system such as OJP
 - Co-op mode for single player maps
+- Rest zones where weapons aren't allowed
