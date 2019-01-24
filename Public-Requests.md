@@ -20,4 +20,4 @@ Below you will find the complete list of people's request via e-mail or discord.
 ## Not reviewed yet
 - Battle system such as OJP
 - Co-op mode for single player maps
-- Rest zones where weapons aren't allowed
+- Rest map areas where weapons aren't allowed
