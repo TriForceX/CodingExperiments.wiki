@@ -11,7 +11,25 @@ Listado de ideas y feedback para la planificación y construcción del mod.
 - Item 2
 - Item 3
 
-## Sistema de combate
+## Ideas de otros mods
+- Item 1
+- Item 2
+- Item 3
+
+# Sistema de combate
+Detalle del sistema de pelea, movimientos y acciones con armas.
+
+## Sable laser
+- Item 1
+- Item 2
+- Item 3
+
+## Fuerza
+- Item 1
+- Item 2
+- Item 3
+
+## Armas
 - Item 1
 - Item 2
 - Item 3
