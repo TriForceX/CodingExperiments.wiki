@@ -48,3 +48,20 @@ Detalle del sistema de pelea, movimientos y acciones con armas.
 - Item 1
 - Item 2
 - Item 3
+# Sistema de quests
+Detalle del sistema de quests repetibles, únicas y de cambio de clase
+
+## Quests repetibles
+- Item 1
+- Item 2
+- Item 3
+
+## Quests únicas (storyline)
+- Item 1
+- Item 2
+- Item 3
+
+## Cambio de clase
+- Item 1
+- Item 2
+- Item 3
