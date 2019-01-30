@@ -6,17 +6,20 @@ Listado de ideas y feedback para la planificación y construcción del mod.
 - Item 2
 - Item 3
 
+## Ideas de otros mods
+- Item 1
+- Item 2
+- Item 3
+
+# Sistema de personalización
+Detalle del sistema de creación de perfil del jugador
+
 ## Razas y customización
 - Item 1
 - Item 2
 - Item 3
 
 ## Clases y roles
-- Item 1
-- Item 2
-- Item 3
-
-## Ideas de otros mods
 - Item 1
 - Item 2
 - Item 3
