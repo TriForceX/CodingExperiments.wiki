@@ -51,6 +51,7 @@ Detalle del sistema de pelea, movimientos y acciones con armas.
 - Item 1
 - Item 2
 - Item 3
+
 # Sistema de quests
 Detalle del sistema de quests repetibles, únicas y de cambio de clase
 
