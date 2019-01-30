@@ -65,6 +65,6 @@ Detalle del sistema de quests repetibles, únicas y de cambio de clase
 - Item 3
 
 ## Cambio de clase
-- Item 1
-- Item 2
+- Las quest de cambio de clase requeriran una cantidad de EXP específica y créditos
+- Cada clase tendrá una quest partícular basada en las principales caracteristicas de la clase a la que va a cambiar
 - Item 3
