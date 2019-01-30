@@ -11,6 +11,11 @@ Listado de ideas y feedback para la planificación y construcción del mod.
 - Item 2
 - Item 3
 
+## Razas y customización
+- Item 1
+- Item 2
+- Item 3
+
 ## Ideas de otros mods
 - Item 1
 - Item 2
