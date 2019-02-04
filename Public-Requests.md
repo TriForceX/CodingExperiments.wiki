@@ -16,6 +16,7 @@ Below you will find the complete list of people's request via e-mail or discord.
 - Custom atmospherics effects (Rain, snow, sun, etc...)
 - Grapple hook
 - Manual lightsaber blocking system
+- Damage & score plums display
 
 ## Not reviewed yet
 - Battle system such as OJP
