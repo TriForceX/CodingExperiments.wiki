@@ -22,3 +22,4 @@ Below you will find the complete list of people's request via e-mail or discord.
 - Battle system such as OJP
 - Co-op mode for single player maps
 - Rest map areas where weapons aren't allowed
+- Fix cd_shadows 2
