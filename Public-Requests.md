@@ -18,7 +18,7 @@ Below you will find the complete list of people's request via e-mail or discord.
 - Manual lightsaber blocking system
 - Damage & score plums display
 
-##Other features
+## Other features
 - Fixed 2D aspect ratio for non 4:3 screens
 - Allow black color in names
 - Server pause mode
