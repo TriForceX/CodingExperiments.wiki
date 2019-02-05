@@ -43,9 +43,9 @@ Detalle del sistema de pelea, movimientos y acciones con armas.
 - Item 3
 
 ## Melee
-- Item 1
-- Item 2
-- Item 3
+- Estilos de combate básicos (rápido, medio y lento)
+- Duelos de Melee
+- Habilidad de pasar a sistema Melee al caer/perder el sable o cambiar de modo al cerrar el sable y guardarlo
 
 # Vehículos y monturas
 - Item 1
