@@ -20,13 +20,20 @@ Listado de ideas y feedback para la planificación y construcción del mod.
 # Sistema de personalización
 Detalle del sistema de creación de perfil del jugador basados en clases y roles
 
-## Clases y roles
+## Clases
 - Usuario de la fuerza
   - Jedi
   - Sith
+- Humano (?)
+  - Race Driver
+  - Piloto
+  - Mercenario
+
+# Roles
+- Jedi
+- Sith
+- Race Driver
 - Piloto
-  - Carreras
-  - Naves
 - Mercenario
 
 # Sistema de combate
