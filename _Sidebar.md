@@ -1,4 +1,4 @@
-**RPG Lite Mod**
+**Jedi Knight Legacy**
 * [[Home]]
 * [[Server Side]]
   * [[Server Cvars]]
